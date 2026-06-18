@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FlowSpace — Responsive Web Layout</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== HEADER / NAV ===== -->
+  <header class="site-header">
+    <div class="nav-container">
+      <a href="#" class="logo">Flow<span>Space</span></a>
+
+      <!-- Hamburger trigger (Popover API — no JS required) -->
+      <button class="hamburger" popovertarget="mobile-nav" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <!-- Desktop nav -->
+      <nav class="desktop-nav" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#work">Work</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <!-- Mobile popover nav -->
+      <div id="mobile-nav" popover class="mobile-nav" aria-label="Mobile menu">
+        <button class="close-btn" popovertarget="mobile-nav" popovertargetaction="hide" aria-label="Close menu">✕</button>
+        <nav>
+          <a href="#about"    popovertarget="mobile-nav" popovertargetaction="hide">About</a>
+          <a href="#work"     popovertarget="mobile-nav" popovertargetaction="hide">Work</a>
+          <a href="#services" popovertarget="mobile-nav" popovertargetaction="hide">Services</a>
+          <a href="#contact"  popovertarget="mobile-nav" popovertargetaction="hide">Contact</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="about">
+    <div class="hero-content">
+      <p class="eyebrow">Responsive by nature</p>
+      <h1>Design that flows<br><em>on every screen.</em></h1>
+      <p class="hero-sub">We craft digital experiences that feel intentional whether you're on a phone in Bhopal or a monitor in Berlin. Fluid layouts. Zero fixed widths. Pure adaptability.</p>
+      <div class="hero-actions">
+        <a href="#work" class="btn btn-primary">See Our Work</a>
+        <a href="#services" class="btn btn-ghost">What We Do</a>
+      </div>
+    </div>
+    <div class="hero-visual" aria-hidden="true">
+      <div class="device-stack">
+        <div class="device desktop-mock">
+          <div class="screen">
+            <div class="mock-bar"></div>
+            <div class="mock-grid">
+              <div class="mock-block tall"></div>
+              <div class="mock-block"></div>
+              <div class="mock-block"></div>
+            </div>
+          </div>
+        </div>
+        <div class="device mobile-mock">
+          <div class="screen">
+            <div class="mock-bar"></div>
+            <div class="mock-block"></div>
+            <div class="mock-block short"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== STATS STRIP ===== -->
+  <div class="stats-strip">
+    <div class="stat"><strong>62.73%</strong><span>mobile web traffic</span></div>
+    <div class="stat"><strong>44 px</strong><span>min touch target</span></div>
+    <div class="stat"><strong>3</strong><span>breakpoint tiers</span></div>
+    <div class="stat"><strong>500%</strong><span>max accessible zoom</span></div>
+  </div>
+
+  <!-- ===== WORK GRID ===== -->
+  <section class="work-section" id="work">
+    <div class="section-header">
+      <p class="eyebrow">Selected projects</p>
+      <h2>Work that adapts.</h2>
+    </div>
+    <div class="card-grid">
+      <article class="card">
+        <div class="card-thumb card-thumb--teal"></div>
+        <div class="card-body">
+          <span class="tag">E-commerce</span>
+          <h3>Mango Street Market</h3>
+          <p>A fluid product catalogue that reshapes from 4 columns to 1 without a single media-query hack.</p>
+          <a href="#" class="card-link">View case study →</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-thumb card-thumb--sand"></div>
+        <div class="card-body">
+          <span class="tag">SaaS</span>
+          <h3>Orbit Dashboard</h3>
+          <p>A data-dense admin panel that collapses gracefully into a thumb-friendly mobile interface.</p>
+          <a href="#" class="card-link">View case study →</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-thumb card-thumb--navy"></div>
+        <div class="card-body">
+          <span class="tag">Editorial</span>
+          <h3>Kinetic Magazine</h3>
+          <p>Long-form reading experience with fluid clamp() typography from 1 rem on mobile to 1.25 rem on desktop.</p>
+          <a href="#" class="card-link">View case study →</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-thumb card-thumb--rose"></div>
+        <div class="card-body">
+          <span class="tag">Portfolio</span>
+          <h3>Studio Varma</h3>
+          <p>Masonry gallery powered by CSS Grid's auto-fit + minmax — zero JavaScript layout code.</p>
+          <a href="#" class="card-link">View case study →</a>
+        </div>
+      </article>
+      <article class="card card--wide">
+        <div class="card-thumb card-thumb--gradient"></div>
+        <div class="card-body">
+          <span class="tag">Accessibility</span>
+          <h3>AccessFirst Gov Portal</h3>
+          <p>WCAG 2.2 AA compliant portal allowing up to 500 % zoom without horizontal scroll, built with semantic HTML and rem-based spacing throughout.</p>
+          <a href="#" class="card-link">View case study →</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===== SERVICES ===== -->
+  <section class="services-section" id="services">
+    <div class="section-header">
+      <p class="eyebrow">What we do</p>
+      <h2>The full fluid stack.</h2>
+    </div>
+    <div class="services-grid">
+      <div class="service-item">
+        <div class="service-icon">⚡</div>
+        <h3>Mobile-First CSS</h3>
+        <p>We write base styles for the smallest screen, then use min-width media queries to layer in complexity as space allows.</p>
+      </div>
+      <div class="service-item">
+        <div class="service-icon">⬡</div>
+        <h3>Grid + Flexbox</h3>
+        <p>CSS Grid for macro page architecture. Flexbox for micro-component alignment. The two tools working together like a house and its furniture.</p>
+      </div>
+      <div class="service-item">
+        <div class="service-icon">〰</div>
+        <h3>Fluid Typography</h3>
+        <p>Using <code>clamp(1rem, 2.5vw, 2rem)</code> to create font sizes that scale continuously — no abrupt jumps between breakpoints.</p>
+      </div>
+      <div class="service-item">
+        <div class="service-icon">☰</div>
+        <h3>Accessible Navigation</h3>
+        <p>Hamburger menus via the Popover API — no JavaScript required. Keyboard accessible, screen-reader friendly, and styleable with pure CSS.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="contact-section" id="contact">
+    <div class="contact-inner">
+      <p class="eyebrow">Get in touch</p>
+      <h2>Let's build something fluid.</h2>
+      <p class="contact-sub">Got a project that needs to work beautifully on every device? Drop us a message and we'll respond within one business day.</p>
+      <div class="contact-form">
+        <div class="input-row">
+          <label for="name">Name</label>
+          <input type="text" id="name" placeholder="Your name" autocomplete="name" />
+        </div>
+        <div class="input-row">
+          <label for="email">Email</label>
+          <input type="email" id="email" placeholder="you@example.com" autocomplete="email" />
+        </div>
+        <div class="input-row">
+          <label for="message">Message</label>
+          <textarea id="message" rows="4" placeholder="Tell us about your project…"></textarea>
+        </div>
+        <button class="btn btn-primary" type="button">Send Message</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p class="logo">Flow<span>Space</span></p>
+      <p class="footer-copy">© 2026 FlowSpace. Built mobile-first, for every screen.</p>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="#about">About</a>
+        <a href="#work">Work</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+</body>
+</html>
